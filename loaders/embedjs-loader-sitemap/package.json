@@ -7,7 +7,7 @@
         "@cherrystudio/embedjs-loader-web": "0.1.30",
         "debug": "^4.4.0",
         "md5": "^2.3.0",
-        "sitemapper": "^3.2.20"
+        "sitemapper": "^4.1.5"
     },
     "type": "module",
     "main": "./src/index.js",
