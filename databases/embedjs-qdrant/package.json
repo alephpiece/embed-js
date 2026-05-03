@@ -6,7 +6,7 @@
         "@cherrystudio/embedjs-interfaces": "0.1.30",
         "@qdrant/js-client-rest": "^1.12.0",
         "debug": "^4.4.0",
-        "uuid": "^11.0.3"
+        "uuid": "^14.0.0"
     },
     "type": "module",
     "main": "./src/index.js",
