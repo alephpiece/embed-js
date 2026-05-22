@@ -5,7 +5,7 @@
     "dependencies": {
         "@cherrystudio/embedjs-interfaces": "0.1.30",
         "@langchain/cohere": "^0.3.2",
-        "cohere-ai": "^7.15.0"
+        "cohere-ai": "^7.21.0"
     },
     "type": "module",
     "main": "./src/index.js",
